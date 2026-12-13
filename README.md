@@ -1,16 +1,27 @@
-# gitproject
+# BAC MindCheck
 
-A new Flutter project.
+A team competition prototype exploring three kinds of mobile interaction through short games. I worked on this project with classmates and gained experience in interface design and mobile game development.
 
-## Getting Started
+**Figma · Flutter · Flame · Dart**
 
-This project is a starting point for a Flutter application.
+## Game screens
 
-A few resources to get you started if this is your first Flutter project:
+| Movement control | Reaction time | Visual memory |
+| :---: | :---: | :---: |
+| ![Spaceship and virtual joystick](docs/screenshots/control.png) | ![Red square with a prompt to wait for green](docs/screenshots/reaction.png) | ![A highlighted circle on a grid](docs/screenshots/memory.png) |
+| Steer a spaceship with an on-screen joystick. | Wait for a color change before tapping. | Remember which circles light up on a grid. |
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Screenshots from our competition presentation, slides 18–20.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Skills I practiced
+
+- **Figma** — designing mobile screens and prototyping the interface.
+- **Flutter** — building mobile layouts and interactive screens.
+- **Flame** — working with 2D game interactions in Flutter.
+- **Dart** — programming app behavior and game logic.
+
+## Project scope
+
+This page documents our team's competition work. The repository contains a Flutter starter project. The full prototype shown above is not included.
+
+The prototype has no validated accuracy for estimating blood alcohol levels or determining fitness to drive.
