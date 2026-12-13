@@ -1,17 +1,33 @@
 # BAC MindCheck
 
-A team competition prototype exploring three kinds of mobile interaction through short games. I worked on this project with classmates and gained experience in interface design and mobile game development.
+Our team created BAC MindCheck for a student competition. We prototyped the mobile interface in Figma and used Flutter, Flame and Dart to build forms and three mini-games.
 
-**Figma Â· Flutter Â· Flame Â· Dart**
+**Figma · Flutter · Flame · Dart**
+
+## Form screens
+
+| Personal information | Text entry | Data form | Modal dialog |
+| :---: | :---: | :---: | :---: |
+| ![Open dropdown](docs/screenshots/selection.png) | ![Focused input field](docs/screenshots/input.png) | ![Data form](docs/screenshots/form.png) | ![Dialog over the form](docs/screenshots/dialog.png) |
 
 ## Game screens
 
 | Movement control | Reaction time | Visual memory |
 | :---: | :---: | :---: |
-| ![Spaceship and virtual joystick](docs/screenshots/control.png) | ![Red square with a prompt to wait for green](docs/screenshots/reaction.png) | ![A highlighted circle on a grid](docs/screenshots/memory.png) |
-| Steer a spaceship with an on-screen joystick. | Wait for a color change before tapping. | Remember which circles light up on a grid. |
+| ![Virtual joystick](docs/screenshots/control.png) | ![Color prompt](docs/screenshots/reaction.png) | ![Highlighted circle](docs/screenshots/memory.png) |
+| ![Score overlay](docs/screenshots/control-end.png) | ![Reaction feedback](docs/screenshots/reaction-end.png) | ![A second grid state](docs/screenshots/memory-next.png) |
 
-Screenshots from our competition presentation, slides 18â€“20.
+## Summary screen
+
+> **Design example only.** The values shown here are unverified. They cannot establish blood alcohol levels or whether it is safe to drive.
+
+<img src="docs/screenshots/summary.png" width="225" alt="Competition prototype showing the summary layout">
+
+## Figma prototype
+
+![Overview of the original Figma frames](docs/screenshots/figma.png)
+
+All images come from our team's competition slides. Slide 8 shows the Figma design, and slides 16–21 show the mobile screens.
 
 ## Skills I practiced
 
@@ -23,5 +39,3 @@ Screenshots from our competition presentation, slides 18â€“20.
 ## Project scope
 
 This page documents our team's competition work. The repository contains a Flutter starter project. The full prototype shown above is not included.
-
-The prototype has no validated accuracy for estimating blood alcohol levels or determining fitness to drive.
